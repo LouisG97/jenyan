@@ -1,0 +1,8 @@
+-- Configuración: no ejecutes políticas genéricas sin revisar el modelo de acceso.
+-- Este archivo es una guía, no una política universal.
+-- Supabase Auth gestiona el login; después, RLS controla el acceso a cada tabla.
+-- En Supabase Dashboard:
+-- 1) Authentication > Users: crear los usuarios.
+-- 2) Table Editor: habilitar RLS en tablas que contienen datos privados.
+-- 3) Crear políticas específicas para SELECT e INSERT (y luego UPDATE/DELETE según rol).
+-- No concedas acceso público a alumnos, pagos, teléfonos ni datos financieros.

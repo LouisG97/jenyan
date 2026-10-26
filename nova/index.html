@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Nova Space | Administración</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="auth-shell" id="loginView">
+    <section class="login-card">
+      <div class="brand-mark">N</div>
+      <p class="eyebrow">NOVA SPACE</p>
+      <h1>Qué bueno verte.</h1>
+      <p class="muted">Inicia sesión para administrar tu espacio.</p>
+      <form id="loginForm">
+        <label for="email">Correo electrónico</label>
+        <input id="email" name="email" type="email" autocomplete="username" placeholder="admin@tudominio.com" required>
+        <label for="password">Contraseña</label>
+        <div class="password-wrap">
+          <input id="password" name="password" type="password" autocomplete="current-password" required>
+          <button class="text-button" type="button" id="togglePassword">Mostrar</button>
+        </div>
+        <button class="primary-button full" type="submit" id="loginButton">Iniciar sesión</button>
+        <p class="form-message" id="loginMessage" role="status"></p>
+      </form>
+      <p class="tiny muted">Acceso protegido por Supabase Auth.</p>
+    </section>
+  </main>
+
+  <main id="appView" class="app-shell hidden">
+    <aside class="sidebar">
+      <div class="sidebar-brand"><span class="brand-mark small">N</span><div><strong>Nova Space</strong><small>Administración</small></div></div>
+      <nav>
+        <button class="nav-item active" data-page="overview">▦ <span>Resumen</span></button>
+        <button class="nav-item" data-page="records">▤ <span>Registros</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="user-chip"><span class="avatar" id="userAvatar">N</span><div><strong id="userEmail">Usuario</strong><small>Sesión activa</small></div></div>
+        <button class="secondary-button full" id="logoutButton">Cerrar sesión</button>
+      </div>
+    </aside>
+
+    <section class="main-panel">
+      <header class="topbar">
+        <div><p class="eyebrow">PANEL DE CONTROL</p><h1 id="pageTitle">Resumen</h1></div>
+        <span class="status-pill"><span></span> Conectado</span>
+      </header>
+
+      <section id="overviewPage" class="page">
+        <div class="welcome-card">
+          <div><p class="eyebrow">TU ESPACIO, EN ORDEN</p><h2>Bienvenido a Nova Space</h2><p>Accesos rápidos para las tareas que haces todos los días.</p></div>
+          <div class="welcome-orbit" aria-hidden="true">✦</div>
+        </div>
+        <section class="quick-section">
+          <div class="section-heading"><div><h2>Acciones rápidas</h2><p>Un clic y manos a la obra.</p></div></div>
+          <div class="quick-grid">
+            <button class="quick-action" data-quick="gastos"><span class="quick-icon coral">＋</span><span><strong>Nuevo gasto</strong><small>Registrar una salida</small></span><span class="quick-arrow">↗</span></button>
+            <button class="quick-action" data-quick="recordatorios"><span class="quick-icon violet">◷</span><span><strong>Nuevo recordatorio</strong><small>No dejar nada pendiente</small></span><span class="quick-arrow">↗</span></button>
+            <button class="quick-action" data-quick="alumnos"><span class="quick-icon mint">＋</span><span><strong>Nuevo alumno</strong><small>Agregar a un estudiante</small></span><span class="quick-arrow">↗</span></button>
+            <button class="quick-action" data-quick="pagos"><span class="quick-icon blue">＄</span><span><strong>Nuevo pago</strong><small>Registrar un cobro</small></span><span class="quick-arrow">↗</span></button>
+          </div>
+        </section>
+        <section class="reminders-card">
+          <div class="reminders-heading"><div><p class="eyebrow">PARA TENER EN EL RADAR</p><h2>Próximos recordatorios</h2><p>Los 10 más próximos, ordenados por fecha.</p></div><button class="secondary-button" id="allRemindersButton">Ver recordatorios</button></div>
+          <div id="upcomingReminders" class="upcoming-list"><div class="loading-line">Cargando recordatorios…</div></div>
+        </section>
+      </section>
+
+      <section id="recordsPage" class="page hidden">
+        <div class="toolbar">
+          <div class="field-group"><label for="tableSelect">Tabla</label><select id="tableSelect"></select></div>
+          <div class="toolbar-actions"><button class="secondary-button" id="refreshButton">↻ Actualizar</button><button class="primary-button" id="newRecordButton">＋ Nuevo registro</button></div>
+        </div>
+        <div class="notice compact" id="tableHelp">Selecciona una tabla para ver sus registros.</div>
+        <div class="table-card">
+          <div class="table-heading"><div><h2 id="recordsHeading">Registros</h2><p id="recordsSubheading">Datos de Supabase</p></div><span id="recordCount" class="count-pill">0 registros</span></div>
+          <div class="table-scroll"><table><thead id="recordsHead"></thead><tbody id="recordsBody"></tbody></table></div>
+          <div class="empty-state hidden" id="emptyState">No hay registros para mostrar.</div>
+        </div>
+        <p class="footnote">Por seguridad, esta versión limita las columnas visibles y editables a las que devuelve Supabase. No introduzcas secretos ni claves de servicio en este sitio.</p>
+      </section>
+    </section>
+  </main>
+
+  <dialog id="recordDialog" class="record-dialog">
+    <form id="recordForm" method="dialog">
+      <div class="dialog-heading"><div><p class="eyebrow">NOVA SPACE</p><h2>Nuevo registro</h2></div><button type="button" class="close-button" id="closeDialog" aria-label="Cerrar">×</button></div>
+      <p class="muted" id="dialogTableName"></p>
+      <div id="recordFields" class="record-fields"></div>
+      <p class="form-message" id="recordMessage" role="status"></p>
+      <div class="dialog-actions"><button type="button" class="secondary-button" id="cancelRecord">Cancelar</button><button class="primary-button" id="saveRecordButton" type="submit">Guardar registro</button></div>
+    </form>
+  </dialog>
+  <dialog id="editRecordDialog" class="record-dialog">
+    <form id="editRecordForm" method="dialog">
+      <div class="dialog-heading"><div><p class="eyebrow">NOVA SPACE</p><h2>Editar registro</h2></div><button type="button" class="close-button" id="closeEditDialog" aria-label="Cerrar">×</button></div>
+      <p class="muted" id="editDialogTableName"></p>
+      <div id="editRecordFields" class="record-fields"></div>
+      <p class="form-message" id="editRecordMessage" role="status"></p>
+      <div class="dialog-actions"><button type="button" class="secondary-button" id="cancelEditRecord">Cancelar</button><button class="primary-button" id="updateRecordButton" type="submit">Guardar cambios</button></div>
+    </form>
+  </dialog>
+  <div id="toast" class="toast" role="status"></div>
+</body>
+</html>
