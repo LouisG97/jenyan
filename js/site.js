@@ -4,12 +4,28 @@
   var WA = '523320339939';
   var body = document.body;
 
-  // Contador de visitas (panel de estadísticas)
+  // Contador de visitas (panel de estadísticas).
+  // Solo cuenta si alguien toca, desliza, mueve el mouse o se queda 10 segundos: así se ignoran los robots.
   try {
     if (!navigator.webdriver) {
-      navigator.sendBeacon('https://site-stats-ten.vercel.app/api/hit', JSON.stringify({
-        s: location.hostname, p: location.pathname, r: document.referrer, q: location.search, w: screen.width
-      }));
+      var sent = false, timer;
+      var events = ['pointerdown', 'touchstart', 'scroll', 'keydown', 'mousemove', 'wheel'];
+      var send = function () {
+        if (sent) return;
+        sent = true;
+        clearTimeout(timer);
+        events.forEach(function (e) { removeEventListener(e, send, true); });
+        navigator.sendBeacon('https://site-stats-ten.vercel.app/api/hit', JSON.stringify({
+          s: location.hostname, p: location.pathname, r: document.referrer, q: location.search, w: screen.width
+        }));
+      };
+      events.forEach(function (e) { addEventListener(e, send, { capture: true, passive: true }); });
+      var arm = function () {
+        clearTimeout(timer);
+        if (document.visibilityState === 'visible') timer = setTimeout(send, 10000);
+      };
+      arm();
+      document.addEventListener('visibilitychange', arm);
     }
   } catch (e) {}
 
