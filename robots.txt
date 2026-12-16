@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /nova/
+Disallow: /promociones.html
+
+Sitemap: https://www.jenyan.com.mx/sitemap.xml

@@ -3,25 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jenyan - Fotografía Profesional</title>
   
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            primary: '#8292A0'
-          },
-          fontFamily: {
-            serif: ['"DM Serif Display"', 'serif'],
-            sans: ['Inter', 'ui-sans-serif', 'system-ui']
-          }
-        }
-      }
-    }
-  </script>
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/site.js" defer></script>
   
   <!-- FontAwesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -36,7 +20,8 @@
 
   
   <!-- SEO Básico -->
-  <title>Jenyan Fotografía Profesional</title>
+  <title>Jenyan Fotografía Profesional en Guadalajara</title>
+  <link rel="canonical" href="https://www.jenyan.com.mx/">
   <meta name="description" content="Fotografía profesional en Guadalajara: Save the Date, Maternidad y Bebés. Capturamos momentos únicos con calidad artística y elegancia.">
   <meta name="keywords" content="fotografía profesional, save the date, maternidad, bebés, Guadalajara, Jenyan, fotógrafa, sesiones de fotos">
   <meta name="author" content="Jennifer Yanahí Pedroza Hernandez">
@@ -44,8 +29,8 @@
   <!-- Open Graph (Facebook, WhatsApp, LinkedIn) -->
   <meta property="og:title" content="Jenyan Fotografía Profesional">
   <meta property="og:description" content="Capturamos tus momentos más importantes: Save the Date, Maternidad y Bebés.">
-  <meta property="og:image" content="https://www.jenyan.com.mx/img/preview.jpg"> 
-  <meta property="og:url" content="https://www.jenyan.com.mx">
+  <meta property="og:image" content="https://www.jenyan.com.mx/img/og/inicio.jpg"> 
+  <meta property="og:url" content="https://www.jenyan.com.mx/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Jenyan Fotografía">
 
@@ -53,9 +38,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Jenyan Fotografía Profesional">
   <meta name="twitter:description" content="Fotografía profesional en Guadalajara: Save the Date, Maternidad y Bebés.">
-  <meta name="twitter:image" content="https://www.jenyan.com.mx/img/preview.jpg">
+  <meta name="twitter:image" content="https://www.jenyan.com.mx/img/og/inicio.jpg">
 </head>
-<body class="bg-white text-gray-800 font-sans">
+<body data-wa-text="Hola, te escribo desde tu página web" class="bg-white text-gray-800 font-sans">
 
 <script>
   AOS.init({
@@ -131,20 +116,6 @@
 </section>
 
 
-<!-- TEMPORADA NAVIDEÑA -->
-<section id="navidad" class="bg-white py-12">
-  <a href="navidad.html" class="group max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-8 items-center" data-aos="fade-up">
-    <img src="img/navidad/navidad7.jpg" alt="Familia en sesión navideña en estudio" loading="lazy" decoding="async"
-         class="w-full h-72 object-cover object-[50%_40%] rounded-2xl shadow-lg transition-transform md:group-hover:scale-[1.02]">
-    <div class="text-center md:text-left">
-      <p class="text-sm uppercase tracking-widest text-primary mb-2">Temporada</p>
-      <h2 class="text-3xl md:text-4xl font-serif text-gray-800 mb-4">Sesiones navideñas</h2>
-      <p class="text-gray-600 mb-6">Fotos de Navidad en familia, en estudio y con sets decorados. Disponible por temporada.</p>
-      <span class="inline-block px-6 py-3 bg-primary text-white rounded-full shadow-lg group-hover:bg-[#6c7a89] transition">Ver sesiones navideñas</span>
-    </div>
-  </a>
-</section>
-
 <!-- GALERIA PRINCIPAL -->
 <section id="main-images" class="py-16 bg-gray-100">
   <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -164,7 +135,7 @@
     </a>
 
     <a href="book_actor.html" data-aos="fade-down" class="relative overflow-hidden rounded-2xl shadow-lg group">
-      <img src="img/book/book2.jpg" alt="Book de Actor" loading="lazy" decoding="async" class="object-cover object-[50%_10%] w-full h-72 transition-transform md:group-hover:scale-105">
+      <img src="img/book/book7.jpg" alt="Book de actor" loading="lazy" decoding="async" class="object-cover object-[50%_20%] w-full h-72 transition-transform md:group-hover:scale-105">
       <div class="absolute inset-0 bg-black/40 flex items-end justify-center text-white text-2xl font-light opacity-100 transition">
         <span class="mb-12">Book de actor</span>
       </div>
@@ -250,7 +221,7 @@
 
 <!-- FOOTER -->
 <footer class="bg-black text-gray-400 text-center py-6">
-  <p>© 2024 Jenyan, Todos los derechos reservados</p>
+  <p>© <span class="js-year">2026</span> Jenyan, Todos los derechos reservados</p>
 </footer>
 
 <!-- Scripts: menú móvil + autohide header + cerrar menú al navegar -->

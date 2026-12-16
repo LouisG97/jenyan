@@ -5,27 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jenyan Studio Vision - Fotografía conceptual en Guadalajara</title>
 
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            primary: '#8292A0',
-            gold: '#C8A96A',
-            ink: '#0B0B0B',
-            cream: '#F3EEE6'
-          },
-          fontFamily: {
-            display: ['"Cormorant Garamond"', 'serif'],
-            serif: ['"DM Serif Display"', 'serif'],
-            sans: ['Inter', 'ui-sans-serif', 'system-ui']
-          }
-        }
-      }
-    }
-  </script>
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/site.js" defer></script>
 
   <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Serif+Display&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
@@ -50,7 +31,7 @@
   <!-- Open Graph -->
   <meta property="og:title" content="Jenyan Studio Vision - Fotografía conceptual">
   <meta property="og:description" content="Sesiones conceptuales y editoriales: personaje, vestuario, maquillaje y luz.">
-  <meta property="og:image" content="https://www.jenyan.com.mx/img/vision/vision14.jpg">
+  <meta property="og:image" content="https://www.jenyan.com.mx/img/og/studio-vision.jpg">
   <meta property="og:url" content="https://www.jenyan.com.mx/studio-vision.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Jenyan Fotografía">
@@ -60,7 +41,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Jenyan Studio Vision - Fotografía conceptual">
   <meta name="twitter:description" content="Sesiones conceptuales y editoriales: personaje, vestuario, maquillaje y luz.">
-  <meta name="twitter:image" content="https://www.jenyan.com.mx/img/vision/vision14.jpg">
+  <meta name="twitter:image" content="https://www.jenyan.com.mx/img/og/studio-vision.jpg">
 
   <style>
     .sv-kicker { letter-spacing: .35em; }
@@ -74,7 +55,7 @@
     .sv-frame:hover::after { border-color: rgba(200,169,106,.6); }
   </style>
 </head>
-<body class="bg-ink text-cream font-sans font-light overflow-x-hidden">
+<body data-wa-text="Hola, vi Jenyan Studio Vision y tengo una idea para una sesión" data-wa-style="gold" class="bg-ink text-cream font-sans font-light overflow-x-hidden">
 <script>
   AOS.init({ duration: 1100, easing: 'ease-out', once: true });
 </script>
@@ -254,6 +235,30 @@
     </section>
   </div>
 
+
+  <!-- Preguntas frecuentes -->
+  <section id="preguntas" class="py-24 px-6 border-t border-white/10">
+    <div class="max-w-3xl mx-auto">
+      <p class="sv-kicker uppercase text-xs text-gold mb-3 text-center">Dudas</p>
+      <h2 class="font-display text-4xl md:text-5xl mb-10 text-center">Preguntas frecuentes</h2>
+      <div class="faq faq--dark">
+        <details>
+          <summary>¿Qué es Jenyan Studio Vision?</summary>
+          <p class="text-cream/70">Es la línea de fotografía conceptual y editorial del estudio. Cada sesión parte de una idea y se arma con personaje, vestuario, maquillaje y luz.</p>
+        </details>
+        <details>
+          <summary>¿Puedo proponer mi propio concepto?</summary>
+          <p class="text-cream/70">Sí. Cuéntanos tu idea por WhatsApp, con referencias si las tienes, y la platicamos.</p>
+        </details>
+        <details>
+          <summary>¿Estas sesiones tienen precio fijo?</summary>
+          <p class="text-cream/70">Por ahora esta sección muestra trabajo de portafolio. Cada proyecto se platica según la idea.</p>
+        </details>
+      </div>
+    </div>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Qué es Jenyan Studio Vision?","acceptedAnswer":{"@type":"Answer","text":"Es la línea de fotografía conceptual y editorial del estudio. Cada sesión parte de una idea y se arma con personaje, vestuario, maquillaje y luz."}},{"@type":"Question","name":"¿Puedo proponer mi propio concepto?","acceptedAnswer":{"@type":"Answer","text":"Sí. Cuéntanos tu idea por WhatsApp, con referencias si las tienes, y la platicamos."}},{"@type":"Question","name":"¿Estas sesiones tienen precio fijo?","acceptedAnswer":{"@type":"Answer","text":"Por ahora esta sección muestra trabajo de portafolio. Cada proyecto se platica según la idea."}}]}</script>
+  </section>
+
   <!-- CONTACTO -->
   <section id="contacto" class="py-28 px-6 border-t border-white/10">
     <div class="max-w-2xl mx-auto text-center" data-aos="fade-up">
@@ -287,7 +292,7 @@
 
 <!-- Footer -->
 <footer class="bg-black text-cream/40 text-center py-6 text-sm">
-  <p>© 2024 Jenyan, Todos los derechos reservados</p>
+  <p>© <span class="js-year">2026</span> Jenyan, Todos los derechos reservados</p>
 </footer>
 
 <script>

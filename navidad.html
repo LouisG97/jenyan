@@ -5,21 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sesiones navideñas en Guadalajara - Jenyan</title>
 
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: { primary: '#8292A0' },
-          fontFamily: {
-            serif: ['"DM Serif Display"', 'serif'],
-            sans: ['Inter', 'ui-sans-serif', 'system-ui']
-          }
-        }
-      }
-    }
-  </script>
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/site.js" defer></script>
 
   <!-- Google Fonts: DM Serif Display (títulos) + Inter (texto) -->
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
@@ -44,7 +31,7 @@
   <!-- Open Graph -->
   <meta property="og:title" content="Sesiones navideñas - Jenyan Fotografía Profesional">
   <meta property="og:description" content="Fotos de Navidad en familia, en estudio y con sets decorados.">
-  <meta property="og:image" content="https://www.jenyan.com.mx/img/navidad/navidad7.jpg">
+  <meta property="og:image" content="https://www.jenyan.com.mx/img/og/navidad.jpg">
   <meta property="og:url" content="https://www.jenyan.com.mx/navidad.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Jenyan Fotografía">
@@ -54,9 +41,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Sesiones navideñas - Jenyan Fotografía Profesional">
   <meta name="twitter:description" content="Fotos de Navidad en familia, en estudio y con sets decorados.">
-  <meta name="twitter:image" content="https://www.jenyan.com.mx/img/navidad/navidad7.jpg">
+  <meta name="twitter:image" content="https://www.jenyan.com.mx/img/og/navidad.jpg">
 </head>
-<body class="bg-gray-50 text-gray-800 font-sans overflow-x-hidden">
+<body data-wa-text="Hola, te escribo desde tu página de sesiones navideñas" class="bg-gray-50 text-gray-800 font-sans overflow-x-hidden">
 <script>
   AOS.init({ duration: 1000, easing: 'ease-in-out', once: true });
 </script>
@@ -158,6 +145,29 @@
     <img id="lightbox-img" src="" alt="Imagen completa" class="max-h-[90%] max-w-[90%] rounded-xl shadow-lg">
   </div>
 
+
+    <!-- Preguntas frecuentes -->
+    <section id="preguntas" class="py-16 bg-white">
+      <div class="max-w-3xl mx-auto px-4">
+        <h2 class="text-3xl font-serif text-center text-gray-800 mb-8">Preguntas frecuentes</h2>
+        <div class="faq text-gray-800">
+        <details>
+          <summary>¿Cuándo hay sesiones navideñas?</summary>
+          <p class="text-gray-600">Son por temporada: abrimos fechas cada fin de año. Escríbenos por WhatsApp y te avisamos cuando abramos la próxima.</p>
+        </details>
+        <details>
+          <summary>¿Quiénes pueden salir en la foto?</summary>
+          <p class="text-gray-600">Familias, parejas y niños. En la galería puedes ver varias de nuestras sesiones.</p>
+        </details>
+        <details>
+          <summary>¿Dónde se hacen?</summary>
+          <p class="text-gray-600">En nuestro estudio en Guadalajara, con sets navideños ya montados.</p>
+        </details>
+        </div>
+      </div>
+      <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Cuándo hay sesiones navideñas?","acceptedAnswer":{"@type":"Answer","text":"Son por temporada: abrimos fechas cada fin de año. Escríbenos por WhatsApp y te avisamos cuando abramos la próxima."}},{"@type":"Question","name":"¿Quiénes pueden salir en la foto?","acceptedAnswer":{"@type":"Answer","text":"Familias, parejas y niños. En la galería puedes ver varias de nuestras sesiones."}},{"@type":"Question","name":"¿Dónde se hacen?","acceptedAnswer":{"@type":"Answer","text":"En nuestro estudio en Guadalajara, con sets navideños ya montados."}}]}</script>
+    </section>
+
   <!-- Disponibilidad -->
   <section id="contacto" class="bg-white py-16">
     <div class="max-w-2xl mx-auto px-4 text-center" data-aos="fade-up">
@@ -176,7 +186,7 @@
 
 <!-- Footer -->
 <footer class="bg-primary text-white text-center py-4">
-  <p>© 2024 Jenyan, Todos los derechos reservados</p>
+  <p>© <span class="js-year">2026</span> Jenyan, Todos los derechos reservados</p>
 </footer>
 
 <!-- Scripts: Lightbox + Menú móvil + Autohide header -->

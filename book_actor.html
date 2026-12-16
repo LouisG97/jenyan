@@ -5,23 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Book de actor - Jenyan</title>
 
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            primary: '#8292A0'
-          },
-          fontFamily: {
-            serif: ['"DM Serif Display"', 'serif'],
-            sans: ['Inter', 'ui-sans-serif', 'system-ui']
-          }
-        }
-      }
-    }
-  </script>
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/site.js" defer></script>
 
   <!-- Google Fonts: DM Serif Display (títulos) + Inter (texto) -->
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
@@ -46,7 +31,7 @@
   <!-- Open Graph -->
   <meta property="og:title" content="Book de actor - Jenyan Fotografía Profesional">
   <meta property="og:description" content="Headshots y retratos para casting y agencias. Estilo pulcro y profesional.">
-  <meta property="og:image" content="https://www.jenyan.com.mx/img/book/book4.jpg">
+  <meta property="og:image" content="https://www.jenyan.com.mx/img/og/book.jpg">
   <meta property="og:url" content="https://www.jenyan.com.mx/book_actor.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Jenyan Fotografía">
@@ -56,9 +41,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Book de actor - Jenyan Fotografía Profesional">
   <meta name="twitter:description" content="Headshots y retratos para casting y agencias. Estilo pulcro y profesional.">
-  <meta name="twitter:image" content="https://www.jenyan.com.mx/img/book/book4.jpg">
+  <meta name="twitter:image" content="https://www.jenyan.com.mx/img/og/book.jpg">
 </head>
-<body class="bg-gray-50 text-gray-800 font-sans overflow-x-hidden">
+<body data-wa-text="Hola, te escribo desde tu página de Book de actor" class="bg-gray-50 text-gray-800 font-sans overflow-x-hidden">
 <script>
   AOS.init({ duration: 1000, easing: 'ease-in-out', once: true });
 </script>
@@ -124,14 +109,6 @@
   <!-- Galería -->
   <section id="galeria" class="max-w-6xl mx-auto px-4 mb-16">
     <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-      <img src="img/book/book1.jpg"  alt="Book actor 1"  loading="lazy" decoding="async" class="w-full h-64 object-cover object-[50%_10%] rounded-xl shadow cursor-pointer" onclick="openLightbox(this.src)">
-      <img src="img/book/book3.jpg"  alt="Book actor 2"  loading="lazy" decoding="async" class="w-full h-64 object-cover object-[50%_10%] rounded-xl shadow cursor-pointer" onclick="openLightbox(this.src)">
-      <img src="img/book/book2.jpg"  alt="Book actor 3"  loading="lazy" decoding="async" class="w-full h-64 object-cover object-[50%_15%]    rounded-xl shadow cursor-pointer" onclick="openLightbox(this.src)">
-      <img src="img/book/book4.jpg"  alt="Book actor 4"  loading="lazy" decoding="async" class="w-full h-64 object-cover object-[50%_3%] rounded-xl shadow cursor-pointer" onclick="openLightbox(this.src)">
-      <img src="img/book/book5.jpg"  alt="Book actor 5"  loading="lazy" decoding="async" class="w-full h-64 object-cover object-[50%_3%]    rounded-xl shadow cursor-pointer" onclick="openLightbox(this.src)">
-      <img src="img/book/book6.jpg"  alt="Book actor 6"  loading="lazy" decoding="async" class="w-full h-64 object-cover object-[50%_5%]    rounded-xl shadow cursor-pointer" onclick="openLightbox(this.src)">
-      <img src="img/book/book7.jpg"  alt="Book actor 7"  loading="lazy" decoding="async" class="w-full h-64 object-cover object-[50%_35%] rounded-xl shadow cursor-pointer" onclick="openLightbox(this.src)">
-      <img src="img/book/book8.jpg"  alt="Book actor 8"  loading="lazy" decoding="async" class="w-full h-64 object-cover object-[50%_25%] rounded-xl shadow cursor-pointer" onclick="openLightbox(this.src)">
       <img src="img/book/book9.jpg" alt="Book de actor en Guadalajara 9" loading="lazy" decoding="async" class="w-full h-64 object-cover object-[50%_30%] rounded-xl shadow cursor-pointer" onclick="openLightbox(this.src)">
       <img src="img/book/book10.jpg" alt="Book de actor en Guadalajara 10" loading="lazy" decoding="async" class="w-full h-64 object-cover object-[50%_30%] rounded-xl shadow cursor-pointer" onclick="openLightbox(this.src)">
       <img src="img/book/book11.jpg" alt="Book de actor en Guadalajara 11" loading="lazy" decoding="async" class="w-full h-64 object-cover object-[50%_30%] rounded-xl shadow cursor-pointer" onclick="openLightbox(this.src)">
@@ -139,6 +116,8 @@
       <img src="img/book/book13.jpg" alt="Book de actor en Guadalajara 13" loading="lazy" decoding="async" class="w-full h-64 object-cover object-[50%_30%] rounded-xl shadow cursor-pointer" onclick="openLightbox(this.src)">
       <img src="img/book/book14.jpg" alt="Book de actor en Guadalajara 14" loading="lazy" decoding="async" class="w-full h-64 object-cover object-[50%_30%] rounded-xl shadow cursor-pointer" onclick="openLightbox(this.src)">
       <img src="img/book/book15.jpg" alt="Book de actor en Guadalajara 15" loading="lazy" decoding="async" class="w-full h-64 object-cover object-[50%_30%] rounded-xl shadow cursor-pointer" onclick="openLightbox(this.src)">
+      <img src="img/book/book7.jpg"  alt="Headshot de actriz con mechones rubios para book de actor"  loading="lazy" decoding="async" class="w-full h-64 object-cover object-[50%_35%] rounded-xl shadow cursor-pointer" onclick="openLightbox(this.src)">
+      <img src="img/book/book8.jpg"  alt="Retrato expresivo de actor con la boca abierta"  loading="lazy" decoding="async" class="w-full h-64 object-cover object-[50%_25%] rounded-xl shadow cursor-pointer" onclick="openLightbox(this.src)">
     </div>
 
     <div class="text-center mt-8">
@@ -185,16 +164,49 @@
           <li><b>Archivos digitales:</b> 40 sin retoque + 20 con retoque</li>
         </ul>
         <p class="mt-4 text-xl font-semibold text-gray-800">Precio: $950</p>
+          <button type="button" data-paquete="Book de actor ($950)" class="mt-5 w-full sm:w-auto px-6 py-3 rounded-full bg-primary text-white font-medium shadow hover:bg-[#6c7a89] transition">Quiero este paquete</button>
       </div>
     </div>
   </section>
+
+    <!-- Preguntas frecuentes -->
+    <section id="preguntas" class="py-16 bg-white">
+      <div class="max-w-3xl mx-auto px-4">
+        <h2 class="text-3xl font-serif text-center text-gray-800 mb-8">Preguntas frecuentes</h2>
+        <div class="faq text-gray-800">
+        <details>
+          <summary>¿Para qué me sirve un book de actor?</summary>
+          <p class="text-gray-600">Para presentarte en castings, agencias y plataformas de talento. Son headshots y retratos que muestran tu rostro y tu rango de personajes.</p>
+        </details>
+        <details>
+          <summary>¿Qué incluye la sesión?</summary>
+          <p class="text-gray-600">1 hora de sesión, hasta 2 cambios de vestuario, 40 fotos digitales sin retoque y 20 con retoque.</p>
+        </details>
+        <details>
+          <summary>¿Qué ropa llevo?</summary>
+          <p class="text-gray-600">Tonos lisos o neutros, sin estampados cargados. Trae dos cambios: uno formal y uno casual. Arriba tienes más consejos para prepararte.</p>
+        </details>
+        <details>
+          <summary>¿Me ayudan con las poses y expresiones?</summary>
+          <p class="text-gray-600">Sí. Durante la sesión te guiamos con poses y expresiones para lograr variedad de registros.</p>
+        </details>
+        <details>
+          <summary>¿Cómo aparto mi fecha?</summary>
+          <p class="text-gray-600">Llena el formulario de abajo y se abrirá WhatsApp con tus datos. Ahí te confirmamos la disponibilidad.</p>
+        </details>
+        </div>
+      </div>
+      <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Para qué me sirve un book de actor?","acceptedAnswer":{"@type":"Answer","text":"Para presentarte en castings, agencias y plataformas de talento. Son headshots y retratos que muestran tu rostro y tu rango de personajes."}},{"@type":"Question","name":"¿Qué incluye la sesión?","acceptedAnswer":{"@type":"Answer","text":"1 hora de sesión, hasta 2 cambios de vestuario, 40 fotos digitales sin retoque y 20 con retoque."}},{"@type":"Question","name":"¿Qué ropa llevo?","acceptedAnswer":{"@type":"Answer","text":"Tonos lisos o neutros, sin estampados cargados. Trae dos cambios: uno formal y uno casual. Arriba tienes más consejos para prepararte."}},{"@type":"Question","name":"¿Me ayudan con las poses y expresiones?","acceptedAnswer":{"@type":"Answer","text":"Sí. Durante la sesión te guiamos con poses y expresiones para lograr variedad de registros."}},{"@type":"Question","name":"¿Cómo aparto mi fecha?","acceptedAnswer":{"@type":"Answer","text":"Llena el formulario de abajo y se abrirá WhatsApp con tus datos. Ahí te confirmamos la disponibilidad."}}]}</script>
+    </section>
+
 
   <!-- Formulario -->
   <section id="formulario-reserva" class="py-16 bg-gray-100">
     <div class="max-w-xl mx-auto bg-white p-8 rounded-2xl shadow-lg" data-aos="fade-up">
       <h2 class="text-3xl font-serif text-center text-gray-800 mb-6">Agendar Sesión</h2>
-      <form id="reserva-form" class="space-y-4">
-        <input type="hidden" id="paquete-seleccionado" name="paquete_seleccionado" value="Book de actor">
+      <form id="reserva-form" class="space-y-4" data-servicio="un Book de actor">
+          <p id="paquete-label" class="hidden text-center text-sm text-gray-700 bg-gray-50 rounded-lg py-2"></p>
+        <input type="hidden" id="paquete-seleccionado" name="paquete_seleccionado" value="Book de actor ($950)">
         <input type="text" id="nombre" name="nombre" placeholder="Nombre completo" required
                class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-primary">
         <input type="tel" id="telefono" name="telefono" placeholder="Número de teléfono" required
@@ -204,7 +216,7 @@
         <input type="text" id="codigo-descuento" name="codigo_descuento" placeholder="Código de descuento (opcional)"
                class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-primary">
         <div class="text-center">
-          <button type="submit" onclick="sendToWhatsapp(event)"
+          <button type="submit"
                   class="px-6 py-3 bg-primary text-white font-semibold rounded-full shadow-lg hover:bg-[#6c7a89] transition">
             Agendar cita por WhatsApp
           </button>
@@ -216,7 +228,7 @@
 
 <!-- Footer -->
 <footer class="bg-primary text-white text-center py-4">
-  <p>© 2024 Jenyan, Todos los derechos reservados</p>
+  <p>© <span class="js-year">2026</span> Jenyan, Todos los derechos reservados</p>
 </footer>
 
 <!-- Scripts: Lightbox + Menú móvil + Autohide header + WhatsApp -->
@@ -255,26 +267,6 @@
     const openMenu  = () => { panel.classList.remove('hidden'); btn?.setAttribute('aria-expanded','true'); };
     btn?.addEventListener('click', () => panel.classList.contains('hidden') ? openMenu() : closeMenu());
     panel?.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
-
-    // WhatsApp
-    window.sendToWhatsapp = (event) => {
-      event.preventDefault();
-      const nombre   = document.getElementById("nombre").value.trim();
-      const telefono = document.getElementById("telefono").value.trim();
-      const fecha    = document.getElementById("fecha").value;
-      const paquete  = document.getElementById("paquete-seleccionado").value;
-      const desc     = document.getElementById("codigo-descuento").value.trim();
-
-      const mensaje = `Hola, soy ${nombre}
-Quiero agendar un Book de actor
-Teléfono: ${telefono}
-Fecha: ${fecha}
-Paquete: ${paquete}
-Código de descuento: ${desc || 'N/A'}`;
-
-      const url = "https://wa.me/523320339939?text=" + encodeURIComponent(mensaje);
-      window.open(url, '_blank')?.focus();
-    };
   })();
 </script>
 </body>

@@ -5,21 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Save the Date - Jenyan</title>
 
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: { primary: '#8292A0' },
-          fontFamily: {
-            serif: ['"DM Serif Display"', 'serif'],
-            sans: ['Inter', 'ui-sans-serif', 'system-ui']
-          }
-        }
-      }
-    }
-  </script>
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/site.js" defer></script>
 
   <!-- Google Fonts: DM Serif Display (títulos) + Inter (texto) -->
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
@@ -44,7 +31,7 @@
   <!-- Open Graph -->
   <meta property="og:title" content="Save the Date - Jenyan Fotografía Profesional">
   <meta property="og:description" content="Sesiones de pareja elegantes y atemporales para anunciar su gran día.">
-  <meta property="og:image" content="https://www.jenyan.com.mx/img/save3.jpeg">
+  <meta property="og:image" content="https://www.jenyan.com.mx/img/og/savethedate.jpg">
   <meta property="og:url" content="https://www.jenyan.com.mx/savethedate.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Jenyan Fotografía">
@@ -54,9 +41,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Save the Date - Jenyan Fotografía Profesional">
   <meta name="twitter:description" content="Sesiones de pareja elegantes y atemporales para anunciar su gran día.">
-  <meta name="twitter:image" content="https://www.jenyan.com.mx/img/save3.jpeg">
+  <meta name="twitter:image" content="https://www.jenyan.com.mx/img/og/savethedate.jpg">
 </head>
-<body class="bg-gray-50 text-gray-800 font-sans overflow-x-hidden">
+<body data-wa-text="Hola, te escribo desde tu página de Save the Date" class="bg-gray-50 text-gray-800 font-sans overflow-x-hidden">
 <script>
   AOS.init({ duration: 1000, easing: 'ease-in-out', once: true });
 </script>
@@ -163,16 +150,49 @@
           <li><b>Fotografías digitales:</b> 40 sin retoque + 10 con retoque</li>
         </ul>
         <p class="mt-4 text-xl font-semibold text-gray-800">Precio: $1,399</p>
+          <button type="button" data-paquete="Save the Date ($1,399)" class="mt-5 w-full sm:w-auto px-6 py-3 rounded-full bg-primary text-white font-medium shadow hover:bg-[#6c7a89] transition">Quiero este paquete</button>
       </div>
     </div>
   </section>
+
+    <!-- Preguntas frecuentes -->
+    <section id="preguntas" class="py-16 bg-white">
+      <div class="max-w-3xl mx-auto px-4">
+        <h2 class="text-3xl font-serif text-center text-gray-800 mb-8">Preguntas frecuentes</h2>
+        <div class="faq text-gray-800">
+        <details>
+          <summary>¿Para qué sirven las fotos Save the Date?</summary>
+          <p class="text-gray-600">Para anunciar la fecha de su boda: invitaciones digitales, redes sociales o impresas. También quedan como recuerdo de su compromiso.</p>
+        </details>
+        <details>
+          <summary>¿La sesión es en estudio o en exterior?</summary>
+          <p class="text-gray-600">Puede ser en interior o en exterior. Platicamos el lugar al agendar.</p>
+        </details>
+        <details>
+          <summary>¿Qué incluye el paquete?</summary>
+          <p class="text-gray-600">1 hora de sesión, 40 fotografías digitales sin retoque, 10 con retoque, 5 fotos impresas de 5x7 y 1 de regalo de 13x19.</p>
+        </details>
+        <details>
+          <summary>¿Cómo nos vestimos?</summary>
+          <p class="text-gray-600">Coordinen colores sin ir idénticos. Los tonos lisos y neutros se ven mejor que los estampados grandes. Pueden traer un segundo cambio si quieren variar.</p>
+        </details>
+        <details>
+          <summary>¿Con cuánta anticipación conviene hacerla?</summary>
+          <p class="text-gray-600">Lo ideal es hacerla varios meses antes de enviar sus invitaciones, para tener tiempo de diseñarlas con las fotos.</p>
+        </details>
+        </div>
+      </div>
+      <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Para qué sirven las fotos Save the Date?","acceptedAnswer":{"@type":"Answer","text":"Para anunciar la fecha de su boda: invitaciones digitales, redes sociales o impresas. También quedan como recuerdo de su compromiso."}},{"@type":"Question","name":"¿La sesión es en estudio o en exterior?","acceptedAnswer":{"@type":"Answer","text":"Puede ser en interior o en exterior. Platicamos el lugar al agendar."}},{"@type":"Question","name":"¿Qué incluye el paquete?","acceptedAnswer":{"@type":"Answer","text":"1 hora de sesión, 40 fotografías digitales sin retoque, 10 con retoque, 5 fotos impresas de 5x7 y 1 de regalo de 13x19."}},{"@type":"Question","name":"¿Cómo nos vestimos?","acceptedAnswer":{"@type":"Answer","text":"Coordinen colores sin ir idénticos. Los tonos lisos y neutros se ven mejor que los estampados grandes. Pueden traer un segundo cambio si quieren variar."}},{"@type":"Question","name":"¿Con cuánta anticipación conviene hacerla?","acceptedAnswer":{"@type":"Answer","text":"Lo ideal es hacerla varios meses antes de enviar sus invitaciones, para tener tiempo de diseñarlas con las fotos."}}]}</script>
+    </section>
+
 
   <!-- Formulario -->
   <section id="formulario-reserva" class="py-16 bg-gray-100">
     <div class="max-w-xl mx-auto bg-white p-8 rounded-2xl shadow-lg" data-aos="fade-up">
       <h2 class="text-3xl font-serif text-center text-gray-800 mb-6">Agendar Sesión</h2>
-      <form id="reserva-form" class="space-y-4">
-        <input type="hidden" id="paquete-seleccionado" name="paquete_seleccionado" value="Save the Date">
+      <form id="reserva-form" class="space-y-4" data-servicio="una sesión Save the Date">
+          <p id="paquete-label" class="hidden text-center text-sm text-gray-700 bg-gray-50 rounded-lg py-2"></p>
+        <input type="hidden" id="paquete-seleccionado" name="paquete_seleccionado" value="Save the Date ($1,399)">
         <input type="text" id="nombre" name="nombre" placeholder="Nombre completo" required
                class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-primary">
         <input type="tel" id="telefono" name="telefono" placeholder="Número de teléfono" required
@@ -182,7 +202,7 @@
         <input type="text" id="codigo-descuento" name="codigo_descuento" placeholder="Código de descuento (opcional)"
                class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-primary">
         <div class="text-center">
-          <button type="submit" onclick="sendToWhatsapp(event)"
+          <button type="submit"
                   class="px-6 py-3 bg-primary text-white font-semibold rounded-full shadow-lg hover:bg-[#6c7a89] transition">
             Agendar cita por WhatsApp
           </button>
@@ -194,7 +214,7 @@
 
 <!-- Footer -->
 <footer class="bg-primary text-white text-center py-4">
-  <p>© 2024 Jenyan, Todos los derechos reservados</p>
+  <p>© <span class="js-year">2026</span> Jenyan, Todos los derechos reservados</p>
 </footer>
 
 <!-- Scripts: Lightbox + Menú móvil + Autohide header -->
@@ -233,26 +253,6 @@
     const openMenu  = () => { panel.classList.remove('hidden'); btn?.setAttribute('aria-expanded','true'); };
     btn?.addEventListener('click', () => panel.classList.contains('hidden') ? openMenu() : closeMenu());
     panel?.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
-
-    // WhatsApp
-    window.sendToWhatsapp = (event) => {
-      event.preventDefault();
-      const nombre   = document.getElementById("nombre").value.trim();
-      const telefono = document.getElementById("telefono").value.trim();
-      const fecha    = document.getElementById("fecha").value;
-      const paquete  = document.getElementById("paquete-seleccionado").value;
-      const desc     = document.getElementById("codigo-descuento").value.trim();
-
-      const mensaje = `Hola, soy ${nombre}
-Quiero agendar una sesión Save the Date
-Teléfono: ${telefono}
-Fecha: ${fecha}
-Paquete: ${paquete}
-Código de descuento: ${desc || 'N/A'}`;
-
-      const url = "https://wa.me/523320339939?text=" + encodeURIComponent(mensaje);
-      window.open(url, '_blank')?.focus();
-    };
   })();
 </script>
 </body>
