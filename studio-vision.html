@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jenyan Studio Vision - Fotografía conceptual en Guadalajara</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#8292A0',
+            gold: '#C8A96A',
+            ink: '#0B0B0B',
+            cream: '#F3EEE6'
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'serif'],
+            serif: ['"DM Serif Display"', 'serif'],
+            sans: ['Inter', 'ui-sans-serif', 'system-ui']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Serif+Display&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- AOS Animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📸</text></svg>">
+
+  <!-- SEO -->
+  <meta name="description" content="Jenyan Studio Vision: sesiones de fotografía conceptual y editorial en Guadalajara. Personaje, vestuario, maquillaje artístico y luz de estudio.">
+  <meta name="keywords" content="fotografía conceptual, sesión editorial, fotografía artística, sesión de fotos conceptual Guadalajara, maquillaje artístico, Jenyan Studio Vision">
+  <meta name="author" content="Jennifer Yanahí Pedroza Hernandez">
+  <link rel="canonical" href="https://www.jenyan.com.mx/studio-vision.html">
+  <meta name="robots" content="index,follow">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Jenyan Studio Vision - Fotografía conceptual">
+  <meta property="og:description" content="Sesiones conceptuales y editoriales: personaje, vestuario, maquillaje y luz.">
+  <meta property="og:image" content="https://www.jenyan.com.mx/img/vision/vision14.jpg">
+  <meta property="og:url" content="https://www.jenyan.com.mx/studio-vision.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Jenyan Fotografía">
+  <meta property="og:locale" content="es_MX">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Jenyan Studio Vision - Fotografía conceptual">
+  <meta name="twitter:description" content="Sesiones conceptuales y editoriales: personaje, vestuario, maquillaje y luz.">
+  <meta name="twitter:image" content="https://www.jenyan.com.mx/img/vision/vision14.jpg">
+
+  <style>
+    .sv-kicker { letter-spacing: .35em; }
+    .sv-rule { width: 64px; height: 1px; background: #C8A96A; }
+    .sv-masonry { column-gap: 1rem; }
+    .sv-masonry > * { break-inside: avoid; margin-bottom: 1rem; }
+    .sv-photo { transition: transform .6s ease, filter .6s ease; filter: saturate(.95); }
+    .sv-frame:hover .sv-photo { transform: scale(1.03); filter: saturate(1.05); }
+    .sv-frame { position: relative; overflow: hidden; border-radius: 2px; }
+    .sv-frame::after { content: ""; position: absolute; inset: 0; border: 1px solid rgba(200,169,106,0); transition: border-color .4s ease; pointer-events: none; }
+    .sv-frame:hover::after { border-color: rgba(200,169,106,.6); }
+  </style>
+</head>
+<body class="bg-ink text-cream font-sans font-light overflow-x-hidden">
+<script>
+  AOS.init({ duration: 1100, easing: 'ease-out', once: true });
+</script>
+
+<!-- HEADER -->
+<header id="site-header" class="fixed top-0 w-full z-50 bg-black/60 backdrop-blur-md text-white transition-transform duration-500 border-b border-white/5">
+  <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-3">
+    <a href="index.html" class="shrink-0"><img src="img/JenyanLogo.png" alt="Jenyan Logo" class="h-12"></a>
+    <nav class="hidden lg:flex gap-5 xl:gap-8 whitespace-nowrap text-lg font-light">
+      <a href="index.html" class="hover:text-gold transition-colors">Inicio</a>
+      <a href="maternidad.html" class="hover:text-gold transition-colors">Maternidad</a>
+      <a href="newborn.html" class="hover:text-gold transition-colors">Bebés</a>
+      <a href="savethedate.html" class="hover:text-gold transition-colors">Save the Date</a>
+      <a href="book_actor.html" class="hover:text-gold transition-colors">Book de actor</a>
+      <a href="navidad.html" class="hover:text-gold transition-colors">Navidad</a>
+      <a href="studio-vision.html" class="text-gold" aria-current="page">Jenyan Studio Vision</a>
+      <a href="#contacto" class="hover:text-gold transition-colors">Contacto</a>
+    </nav>
+    <button id="menu-btn" class="lg:hidden text-2xl" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú">
+      <i class="fas fa-bars"></i>
+    </button>
+  </div>
+  <div id="mobile-menu" class="hidden lg:hidden w-full bg-black/95 backdrop-blur-md text-white shadow-2xl">
+    <nav class="px-4 py-4 space-y-2 text-lg">
+      <a href="index.html" class="flex items-center gap-3 px-4 py-3 rounded-xl bg-white/5 hover:bg-white/10"><i class="fas fa-house"></i> <span>Inicio</span></a>
+      <a href="maternidad.html" class="flex items-center gap-3 px-4 py-3 rounded-xl bg-white/5 hover:bg-white/10"><i class="fas fa-person-pregnant"></i> <span>Maternidad</span></a>
+      <a href="newborn.html" class="flex items-center gap-3 px-4 py-3 rounded-xl bg-white/5 hover:bg-white/10"><i class="fas fa-baby"></i> <span>Bebés</span></a>
+      <a href="savethedate.html" class="flex items-center gap-3 px-4 py-3 rounded-xl bg-white/5 hover:bg-white/10"><i class="fas fa-calendar-check"></i> <span>Save the Date</span></a>
+      <a href="book_actor.html" class="flex items-center gap-3 px-4 py-3 rounded-xl bg-white/5 hover:bg-white/10"><i class="fas fa-theater-masks"></i> <span>Book de actor</span></a>
+      <a href="navidad.html" class="flex items-center gap-3 px-4 py-3 rounded-xl bg-white/5 hover:bg-white/10"><i class="fas fa-tree"></i> <span>Navidad</span></a>
+      <a href="studio-vision.html" class="flex items-center gap-3 px-4 py-3 rounded-xl bg-white/10 text-gold font-medium"><i class="fas fa-camera-retro"></i> <span>Jenyan Studio Vision</span></a>
+      <a href="#contacto" class="flex items-center gap-3 px-4 py-3 rounded-xl bg-white/5 hover:bg-white/10"><i class="fas fa-envelope"></i> <span>Contacto</span></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="relative h-screen min-h-[620px] overflow-hidden">
+    <img src="img/vision/vision14.jpg" alt="Retrato editorial con saco gris, corbata y guante rojo"
+         class="absolute inset-0 w-full h-full object-cover object-[50%_20%] md:object-[70%_20%]">
+    <div class="absolute inset-0 bg-gradient-to-t md:bg-gradient-to-r from-black via-black/70 to-transparent"></div>
+    <div class="relative h-full max-w-7xl mx-auto px-6 flex items-end md:items-center pb-20 md:pb-0">
+      <div class="max-w-xl">
+        <p class="sv-kicker uppercase text-xs text-gold mb-6">Jenyan Studio Vision</p>
+        <h1 class="font-display text-5xl md:text-7xl leading-[1.05] mb-6">Fotografía<br><em class="text-gold">de autor</em></h1>
+        <div class="sv-rule mb-6"></div>
+        <p class="text-lg text-cream/80 leading-relaxed mb-10">
+          Sesiones conceptuales y editoriales. Cada una parte de una idea y se construye con personaje, vestuario, maquillaje y luz.
+        </p>
+        <a href="#colecciones" class="inline-flex items-center gap-3 px-8 py-3 border border-gold text-gold uppercase tracking-[.25em] text-xs hover:bg-gold hover:text-ink transition">
+          Ver colecciones <i class="fas fa-arrow-down text-[10px]"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MANIFIESTO -->
+  <section class="py-24 px-6 border-b border-white/10">
+    <div class="max-w-3xl mx-auto text-center" data-aos="fade-up">
+      <p class="font-display italic text-3xl md:text-4xl leading-snug text-cream/90">
+        Un retrato bonito se olvida. Uno con historia se queda.
+      </p>
+    </div>
+    <div class="max-w-6xl mx-auto mt-20 grid grid-cols-2 md:grid-cols-4 gap-10 text-center">
+      <div data-aos="fade-up">
+        <i class="fas fa-lightbulb text-gold text-xl mb-4"></i>
+        <h3 class="font-display text-2xl mb-2">Concepto</h3>
+        <p class="text-sm text-cream/60">Una idea clara antes de encender la luz.</p>
+      </div>
+      <div data-aos="fade-up" data-aos-delay="100">
+        <i class="fas fa-wand-magic-sparkles text-gold text-xl mb-4"></i>
+        <h3 class="font-display text-2xl mb-2">Estilismo</h3>
+        <p class="text-sm text-cream/60">Vestuario, maquillaje y detalles pensados para el personaje.</p>
+      </div>
+      <div data-aos="fade-up" data-aos-delay="200">
+        <i class="fas fa-sun text-gold text-xl mb-4"></i>
+        <h3 class="font-display text-2xl mb-2">Luz</h3>
+        <p class="text-sm text-cream/60">Iluminación de estudio hecha para cada escena.</p>
+      </div>
+      <div data-aos="fade-up" data-aos-delay="300">
+        <i class="fas fa-pen-nib text-gold text-xl mb-4"></i>
+        <h3 class="font-display text-2xl mb-2">Edición</h3>
+        <p class="text-sm text-cream/60">Retoque y color con acabado editorial.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLECCIONES -->
+  <div id="colecciones">
+
+    <!-- 01 Circo -->
+    <section class="py-24 px-6">
+      <div class="max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-12" data-aos="fade-up">
+          <div>
+            <p class="sv-kicker uppercase text-xs text-gold mb-3">Colección 01</p>
+            <h2 class="font-display text-4xl md:text-5xl">Circo</h2>
+          </div>
+          <p class="max-w-md text-cream/60">Un payaso melancólico, globos en colores primarios y un cierre en blanco y negro.</p>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <figure class="sv-frame col-span-2 md:row-span-2" data-aos="fade-up"><img class="sv-photo w-full h-full object-cover cursor-zoom-in" src="img/vision/vision6.jpg" alt="Payaso triste con chaqueta roja y globos de colores" loading="lazy" decoding="async"></figure>
+          <figure class="sv-frame aspect-[3/4]" data-aos="fade-up"><img class="sv-photo w-full h-full object-cover cursor-zoom-in" src="img/vision/vision4.jpg" alt="Payaso de cuerpo completo con chaqueta de piel roja" loading="lazy" decoding="async"></figure>
+          <figure class="sv-frame aspect-[3/4]" data-aos="fade-up" data-aos-delay="100"><img class="sv-photo w-full h-full object-cover cursor-zoom-in" src="img/vision/vision5.jpg" alt="Payaso en cuclillas sosteniendo globos amarillo, azul y rojo" loading="lazy" decoding="async"></figure>
+          <figure class="sv-frame aspect-[3/4]" data-aos="fade-up"><img class="sv-photo w-full h-full object-cover object-top cursor-zoom-in" src="img/vision/vision7.jpg" alt="Payaso sonriendo junto a globos azul y rojo" loading="lazy" decoding="async"></figure>
+          <figure class="sv-frame aspect-[3/4]" data-aos="fade-up" data-aos-delay="100"><img class="sv-photo w-full h-full object-cover cursor-zoom-in" src="img/vision/vision8.jpg" alt="Payaso sentado en banco, fotografía en blanco y negro" loading="lazy" decoding="async"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Listones -->
+    <section class="py-24 px-6 bg-[#120c0d]">
+      <div class="max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-12" data-aos="fade-up">
+          <div>
+            <p class="sv-kicker uppercase text-xs text-gold mb-3">Colección 02</p>
+            <h2 class="font-display text-4xl md:text-5xl">Listones</h2>
+          </div>
+          <p class="max-w-md text-cream/60">Rojo vino y rosa, listones rasgados, maquillaje artístico y movimiento.</p>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+          <figure class="sv-frame aspect-[5/7]" data-aos="fade-up"><img class="sv-photo w-full h-full object-cover cursor-zoom-in" src="img/vision/vision17.jpg" alt="Retrato con maquillaje artístico de puntos y cejas plateadas" loading="lazy" decoding="async"></figure>
+          <figure class="sv-frame aspect-[5/7]" data-aos="fade-up"><img class="sv-photo w-full h-full object-cover cursor-zoom-in" src="img/vision/vision9.jpg" alt="Modelo con vestido de listones rojos y blancos en pose de baile" loading="lazy" decoding="async"></figure>
+          <figure class="sv-frame aspect-[5/7]" data-aos="fade-up"><img class="sv-photo w-full h-full object-cover cursor-zoom-in" src="img/vision/vision11.jpg" alt="Modelo sentada sobre fondo rosa con listones color vino" loading="lazy" decoding="async"></figure>
+          <figure class="sv-frame aspect-[5/7]" data-aos="fade-up"><img class="sv-photo w-full h-full object-cover cursor-zoom-in" src="img/vision/vision12.jpg" alt="Modelo con botas rojas de charol y listones sobre fondo rosa" loading="lazy" decoding="async"></figure>
+          <figure class="sv-frame aspect-[5/7]" data-aos="fade-up"><img class="sv-photo w-full h-full object-cover cursor-zoom-in" src="img/vision/vision10.jpg" alt="Modelo en movimiento con vestido de listones" loading="lazy" decoding="async"></figure>
+          <figure class="sv-frame aspect-[5/7]" data-aos="fade-up"><img class="sv-photo w-full h-full object-cover cursor-zoom-in" src="img/vision/vision18.jpg" alt="Retrato cercano con maquillaje artístico y top color vino" loading="lazy" decoding="async"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 y 04 -->
+    <section class="py-24 px-6">
+      <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-16">
+        <div>
+          <div class="mb-10" data-aos="fade-up">
+            <p class="sv-kicker uppercase text-xs text-gold mb-3">Colección 03</p>
+            <h2 class="font-display text-4xl md:text-5xl mb-3">Rebelde</h2>
+            <p class="text-cream/60">Saco gris, corbata y lentes rojos. Actitud de portada.</p>
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <figure class="sv-frame" data-aos="fade-up"><img class="sv-photo w-full cursor-zoom-in" src="img/vision/vision13.jpg" alt="Retrato con saco gris, corbata roja y lentes rojos" loading="lazy" decoding="async"></figure>
+            <figure class="sv-frame" data-aos="fade-up" data-aos-delay="100"><img class="sv-photo w-full cursor-zoom-in" src="img/vision/vision14.jpg" alt="Retrato con saco gris y guante rojo, cabello en movimiento" loading="lazy" decoding="async"></figure>
+          </div>
+        </div>
+        <div>
+          <div class="mb-10" data-aos="fade-up">
+            <p class="sv-kicker uppercase text-xs text-gold mb-3">Colección 04</p>
+            <h2 class="font-display text-4xl md:text-5xl mb-3">Celebración</h2>
+            <p class="text-cream/60">Un cumpleaños tratado como editorial: luz de escenario, negro y rojo.</p>
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <figure class="sv-frame" data-aos="fade-up"><img class="sv-photo w-full cursor-zoom-in" src="img/vision/vision15.jpg" alt="Sesión de cumpleaños editorial con letrero Happy Birthday y lentes rojos" loading="lazy" decoding="async"></figure>
+            <figure class="sv-frame" data-aos="fade-up" data-aos-delay="100"><img class="sv-photo w-full cursor-zoom-in" src="img/vision/vision16.jpg" alt="Sesión de cumpleaños con pastel negro y vestido de encaje" loading="lazy" decoding="async"></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 Luz y textura -->
+    <section class="py-24 px-6 bg-[#100f0e]">
+      <div class="max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-12" data-aos="fade-up">
+          <div>
+            <p class="sv-kicker uppercase text-xs text-gold mb-3">Colección 05</p>
+            <h2 class="font-display text-4xl md:text-5xl">Luz y textura</h2>
+          </div>
+          <p class="max-w-md text-cream/60">Luz roja, encaje y superficies metálicas.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-4 items-start">
+          <figure class="sv-frame" data-aos="fade-up"><img class="sv-photo w-full cursor-zoom-in" src="img/vision/vision2.jpg" alt="Silueta sentada bajo luz roja en penumbra" loading="lazy" decoding="async"></figure>
+          <figure class="sv-frame" data-aos="fade-up" data-aos-delay="100"><img class="sv-photo w-full cursor-zoom-in" src="img/vision/vision3.jpg" alt="Modelo de cabello rojo con vestido de encaje recostada" loading="lazy" decoding="async"></figure>
+          <figure class="sv-frame" data-aos="fade-up" data-aos-delay="200"><img class="sv-photo w-full cursor-zoom-in" src="img/vision/vision1.jpg" alt="Modelo con botas plateadas y chaqueta metálica junto a esfera de espejos" loading="lazy" decoding="async"></figure>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="py-28 px-6 border-t border-white/10">
+    <div class="max-w-2xl mx-auto text-center" data-aos="fade-up">
+      <p class="sv-kicker uppercase text-xs text-gold mb-6">Material de portafolio</p>
+      <h2 class="font-display text-4xl md:text-6xl mb-6">¿Tienes una idea?</h2>
+      <div class="sv-rule mx-auto mb-8"></div>
+      <p class="text-cream/70 leading-relaxed mb-10">
+        Esta sección muestra proyectos de portafolio del estudio. Si tienes un concepto que quieras llevar a fotos, cuéntamelo y lo platicamos.
+      </p>
+      <a href="https://wa.me/523320339939?text=Hola, vi Jenyan Studio Vision y tengo una idea para una sesión" target="_blank"
+         class="inline-flex items-center gap-3 px-8 py-4 bg-gold text-ink uppercase tracking-[.25em] text-xs font-medium hover:bg-cream transition">
+        <i class="fab fa-whatsapp text-base"></i> Platicar mi idea
+      </a>
+      <p class="mt-8 text-sm text-cream/50">
+        <a href="https://www.instagram.com/loveslens_foto" target="_blank" class="hover:text-gold"><i class="fab fa-instagram"></i> loveslens_foto</a>
+        <span class="mx-3">·</span>
+        <a href="mailto:jenyanlove@gmail.com" class="hover:text-gold">jenyanlove@gmail.com</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<!-- Lightbox -->
+<div id="lightbox" class="hidden fixed inset-0 bg-black/95 flex items-center justify-center z-[60]" role="dialog" aria-modal="true" aria-label="Imagen ampliada">
+  <button class="absolute top-5 right-6 text-cream/80 hover:text-gold text-4xl" aria-label="Cerrar" data-lb="close">&times;</button>
+  <button class="absolute left-2 md:left-6 text-cream/70 hover:text-gold text-3xl p-4" aria-label="Anterior" data-lb="prev"><i class="fas fa-chevron-left"></i></button>
+  <img id="lightbox-img" src="" alt="" class="max-h-[90vh] max-w-[88vw] shadow-2xl">
+  <button class="absolute right-2 md:right-6 text-cream/70 hover:text-gold text-3xl p-4" aria-label="Siguiente" data-lb="next"><i class="fas fa-chevron-right"></i></button>
+  <p id="lightbox-count" class="absolute bottom-5 text-xs tracking-[.3em] text-cream/50"></p>
+</div>
+
+<!-- Footer -->
+<footer class="bg-black text-cream/40 text-center py-6 text-sm">
+  <p>© 2024 Jenyan, Todos los derechos reservados</p>
+</footer>
+
+<script>
+  (function(){
+    // Lightbox con navegación
+    const photos = [...document.querySelectorAll('#colecciones .sv-photo')];
+    const lb = document.getElementById('lightbox');
+    const img = document.getElementById('lightbox-img');
+    const count = document.getElementById('lightbox-count');
+    let current = 0;
+    const show = (i) => {
+      current = (i + photos.length) % photos.length;
+      img.src = photos[current].src;
+      img.alt = photos[current].alt;
+      count.textContent = (current + 1) + ' / ' + photos.length;
+      lb.classList.remove('hidden');
+    };
+    const close = () => lb.classList.add('hidden');
+    photos.forEach((p, i) => p.addEventListener('click', () => show(i)));
+    lb.addEventListener('click', (e) => {
+      const action = e.target.closest('[data-lb]')?.dataset.lb;
+      if (action === 'close' || e.target === lb) close();
+      if (action === 'prev') show(current - 1);
+      if (action === 'next') show(current + 1);
+    });
+    document.addEventListener('keydown', (e) => {
+      if (lb.classList.contains('hidden')) return;
+      if (e.key === 'Escape') close();
+      if (e.key === 'ArrowLeft') show(current - 1);
+      if (e.key === 'ArrowRight') show(current + 1);
+    });
+
+    // Autohide header
+    const header = document.getElementById('site-header');
+    let lastScroll = 0, hideTimeout = null;
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY || window.pageYOffset;
+      if (y <= 10) { header.classList.remove('-translate-y-full'); clearTimeout(hideTimeout); }
+      else if (y > lastScroll) { clearTimeout(hideTimeout); hideTimeout = setTimeout(() => header.classList.add('-translate-y-full'), 1800); }
+      else { header.classList.remove('-translate-y-full'); clearTimeout(hideTimeout); }
+      lastScroll = y;
+    }, { passive: true });
+
+    // Menú móvil
+    const btn = document.getElementById('menu-btn');
+    const panel = document.getElementById('mobile-menu');
+    const closeMenu = () => { panel.classList.add('hidden'); btn?.setAttribute('aria-expanded','false'); };
+    const openMenu  = () => { panel.classList.remove('hidden'); btn?.setAttribute('aria-expanded','true'); };
+    btn?.addEventListener('click', () => panel.classList.contains('hidden') ? openMenu() : closeMenu());
+    panel?.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+  })();
+</script>
+</body>
+</html>
