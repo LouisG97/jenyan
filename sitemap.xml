@@ -2,22 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.jenyan.com.mx/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.jenyan.com.mx/maternidad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.jenyan.com.mx/newborn.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.jenyan.com.mx/savethedate.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -26,8 +21,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.jenyan.com.mx/navidad.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <loc>https://www.jenyan.com.mx/temporada.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>

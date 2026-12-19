@@ -28,3 +28,9 @@
 .faq details p { padding-bottom: 1.1rem; line-height: 1.7; }
 .faq--dark details { border-color: rgba(200,169,106,.25); }
 .faq--dark summary::after { color: #C8A96A; }
+
+/* Galerías: la última fila queda centrada cuando no se llena */
+.galeria { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
+.galeria > img { width: calc((100% - 1rem) / 2); }
+@media (min-width: 768px) { .galeria > img { width: calc((100% - 2rem) / 3); } }
+@media (min-width: 1024px) { .galeria:not(.galeria--3) > img { width: calc((100% - 3rem) / 4); } }
